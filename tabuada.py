@@ -1,0 +1,13 @@
+numeroTabuada = int(input("Digite um número para saber a sua tabuada: "))
+
+print("Tabuada do {}".format(numeroTabuada,))
+print("{} x  1  = {}".format(numeroTabuada,(numeroTabuada*1)))
+print("{} x  2  = {}".format(numeroTabuada,(numeroTabuada*2)))
+print("{} x  3  = {}".format(numeroTabuada,(numeroTabuada*3)))
+print("{} x  4  = {}".format(numeroTabuada,(numeroTabuada*4)))
+print("{} x  5  = {}".format(numeroTabuada,(numeroTabuada*5)))
+print("{} x  6  = {}".format(numeroTabuada,(numeroTabuada*6)))
+print("{} x  7  = {}".format(numeroTabuada,(numeroTabuada*7)))
+print("{} x  8  = {}".format(numeroTabuada,(numeroTabuada*8)))
+print("{} x  9  = {}".format(numeroTabuada,(numeroTabuada*9)))
+print("{} x 10 = {}".format(numeroTabuada,(numeroTabuada*10)))
